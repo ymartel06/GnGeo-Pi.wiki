@@ -8,7 +8,7 @@ Bios in neogeo.zip:
 * usa_2slt.bin - _USA_
 * vs-bios.rom - _Japan_
 * asia-s3.rom - _Asia_
-* sp-s2.sp1 - _Europe _
+* sp-s2.sp1 - _Europe_
 * aes-bios.bin - _A.E.S_
 * uni-bios.rom
 
@@ -24,11 +24,3 @@ japan, usa or europe
 
 Set system type to:
 arcade or unibios
-
-Example:
-# country?
-# japan, usa, europe
-country europe
-
-# system type? arcade or home or unibios (unibios.rom needed)
-system arcade
