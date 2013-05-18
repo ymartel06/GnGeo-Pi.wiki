@@ -16,3 +16,19 @@ You can download the latest version of uni-bios at: http://unibios.free.fr
 
 
 _Note: If you have similar files (like ng-lo.rom, ng-sfix.rom) just rename them properly._
+
+You can configure your bios in /home/$user/.gngeo/gngeorc
+
+Set country to:
+japan, usa or europe
+
+Set system type to:
+arcade or unibios
+
+Example:
+# country?
+# japan, usa, europe
+country europe
+
+# system type? arcade or home or unibios (unibios.rom needed)
+system arcade
